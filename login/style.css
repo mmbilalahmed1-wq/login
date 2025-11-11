@@ -1,0 +1,71 @@
+.body{
+    background-image:url(https://tse2.mm.bing.net/th/id/OIP.KD14Ny5uBRqJZdxoNbZZYgHaNK?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3) ;
+    flex-wrap: wrap;
+    
+}
+
+.div{
+   display: flex;
+    flex-wrap: wrap;
+    background-color: rgb(209, 112, 112);
+    justify-content: center;
+    margin-top: 100px ;
+    margin:200px ;
+   width: 30%;
+   justify-self: center;
+  border-radius: 100px;
+  padding-bottom: 40px;
+  height: 40%;
+
+}
+
+.form{
+   justify-self: center;
+    
+  align-content: center;
+  
+}
+
+.input{
+    display: block;
+    margin-top: 20px;
+
+}
+
+.input1{
+    display: block;
+    margin-top: 20px;
+   background-image: url( ./circle-user-solid-full.svg);
+   background-position: 1px;
+}
+
+.input2{
+    display: block;
+    margin-top: 20px;
+}
+
+.input3{
+    display: block;
+    margin-top: 20px;
+}
+
+.input3{
+    display: block;
+    margin-top: 20px;
+}
+
+.input4{
+    display: block;
+    margin-top: 20px;
+}
+
+.input5 {
+    display: block;
+    margin-top: 20px;
+}
+
+.input6{
+    display: block;
+    margin-top: 20px;
+}
+
